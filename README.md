@@ -109,14 +109,14 @@ End-to-end fraud detection system featuring LightGBM modeling (0.8740 test PR-AU
 </td>
 <td width="50%" valign="top">
 
-### 📝 Transformer Text Summarizer
-> **Abstractive NLP summarization served via REST API**
+### 📝 BriefFlow Text Summarizer
+> **Fine-tuned T5-Small, FastAPI API & web workbench**
 
-Implements transformer-based text summarization powered by **T5** and Hugging Face, evaluated on SAMSum and paired with a FastAPI inference service.
+End-to-end abstractive dialogue summarizer powered by fine-tuned **T5-Small**, FastAPI inference API, responsive web workbench, Docker, and GitHub Actions CI.
 
-`Python` · `Hugging Face` · `T5` · `FastAPI`
+`Python` · `T5-Small` · `FastAPI` · `Docker` · `GitHub Actions`
 
-[![View Code](https://img.shields.io/badge/View_Repository-6D28D9?style=flat-square&logo=github&logoColor=white)](https://github.com/Harshit-Mishra1/Text-Summarizer)
+[![View Code](https://img.shields.io/badge/View_Repository-6D28D9?style=flat-square&logo=github&logoColor=white)](https://github.com/Harshit-Mishra1/briefflow-text-summarizer)
 
 </td>
 </tr>
